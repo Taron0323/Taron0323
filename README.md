@@ -20,7 +20,15 @@
 
 📫 You can reach me at **[futaoran2003@gmail.com](mailto:futaoran2003@gmail.com)**.
 
+🎉 **ForeAct** has been accepted to **AAAI 2027** (first author).
+
 ## Publications
+
+**ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching**<br>
+**Taoran Fu** (first author)<br>
+**AAAI 2027 · Accepted**.
+
+Future-action prediction and plan-consistency regularization for lookahead in autoregressive LLM agents.
 
 **[MUR: Multimodal Unified Refinement for Multimedia Recommendation](https://doi.org/10.1007/978-981-96-6588-4_27)**<br>
 **Taoran Fu**, Jiaxuan Cao, Ziqian Wang, Min Yang<br>
