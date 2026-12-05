@@ -5,6 +5,8 @@
 <p align="center">
   <a href="mailto:futaoran2003@gmail.com">Email</a>
   &nbsp;·&nbsp;
+  <a href="#news">News</a>
+  &nbsp;·&nbsp;
   <a href="#publications">Publications</a>
   &nbsp;·&nbsp;
   <a href="#research-interests">Research interests</a>
@@ -20,7 +22,9 @@
 
 📫 You can reach me at **[futaoran2003@gmail.com](mailto:futaoran2003@gmail.com)**.
 
-🎉 **ForeAct** has been accepted to **AAAI 2027** (first author).
+## News
+
+- **2026.12.1** — 🎉 **ForeAct** has been accepted to **AAAI 2027** (first author).
 
 ## Publications
 
@@ -29,6 +33,12 @@
 **AAAI 2027 · Accepted · CCF A · CORE A\***.
 
 Future-action prediction and plan-consistency regularization for lookahead in autoregressive LLM agents.
+
+**[On Temporal Entity Alignment at Scale](https://github.com/eduzrh/LsTEA)**<br>
+Runhao Zhao, Weixin Zeng, **Taoran Fu**, Wenzhe Hou, Xiang Zhao<br>
+**ICDE 2027 · Under review · Third author · CCF A · CORE A\*** · [Technical report](https://github.com/eduzrh/LsTEA/blob/main/Technical_Report.pdf).
+
+Temporal partitioning, progressive candidate refinement, and error-aware optimization for large-scale temporal entity alignment.
 
 **[The Latent Clock: Predicting and Repairing Collision Failure in Video Generation](https://arxiv.org/abs/2611.39271)**<br>
 **Taoran Fu**\*, Ziqian Wang\*, Haoyang Wu\*, Huanyao Zhang, Ji Jiang, Jiepeng Zhou, Long Bai, Qinghua Zhao<br>
