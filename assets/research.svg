@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
+<title id="title">Research directions</title>
+<desc id="desc">Multimodal learning and recommendation; long-horizon LLM agents; multimodal RAG; video generation and world models.</desc>
+<defs><linearGradient id="surface" x2="1" y2="1"><stop stop-color="#101725"/><stop offset="1" stop-color="#090d16"/></linearGradient></defs>
+<rect x=".5" y=".5" width="1199" height="219" rx="20" fill="url(#surface)" stroke="#283143"/>
+<g stroke="#283143"><path d="M300 28v164M600 28v164M900 28v164"/></g>
+<g transform="translate(30 25)" fill="none" stroke="#d8ff6b" stroke-width="1.5">
+ <path d="m8 5 20 12v23L8 52-12 40V17z" transform="translate(20 0)" stroke-opacity=".7"/>
+ <path d="m28 17 23-12 20 12v23L51 52 28 40" stroke-opacity=".38"/>
+ <circle cx="28" cy="28" r="5" fill="#d8ff6b" stroke="none"/>
+ <path d="M28 28 8 17m20 11 23-11m-23 11v23" stroke-opacity=".65"/>
+</g>
+<g transform="translate(330 25)" fill="none" stroke="#8bdcff" stroke-width="1.5" stroke-linecap="round">
+ <path d="M0 37c16 0 13-29 29-29s13 29 29 29 14-29 30-29" stroke-opacity=".55"/>
+ <circle cx="1" cy="37" r="4" fill="#8bdcff" stroke="none"/><circle cx="29" cy="8" r="4" fill="#8bdcff" stroke="none"/>
+ <circle cx="58" cy="37" r="4" fill="#8bdcff" stroke="none"/><path d="m81 3 8 5-8 5"/>
+</g>
+<g transform="translate(630 25)" fill="none" stroke="#a6a1ff" stroke-width="1.5" stroke-linejoin="round">
+ <path d="M0 5h31v40H0zM12 13h12M7 20h17M7 27h14" stroke-opacity=".55"/>
+ <path d="M53 5h31v40H53zM60 13h17M60 20h17M60 27h14" stroke-opacity=".55"/>
+ <path d="M31 25h22m-6-5 6 5-6 5" stroke="#d8ff6b"/>
+</g>
+<g transform="translate(930 25)" fill="none" stroke="#8bdcff" stroke-width="1.5" stroke-linejoin="round">
+ <path d="m0 19 30-16 30 16-30 17zM0 19v25l30 16 30-16V19M30 36v24" stroke-opacity=".55"/>
+ <path d="m36 12 26-8 24 17-26 8z" stroke="#d8ff6b" stroke-opacity=".65"/>
+</g>
+<g fill="#f2f5fb" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="23" font-weight="650" letter-spacing="-.4">
+ <text x="30" y="121">Multimodal learning</text><text x="30" y="153">&amp; recommendation</text>
+ <text x="330" y="121">Long-horizon</text><text x="330" y="153">LLM agents</text>
+ <text x="630" y="121">Multimodal RAG</text>
+ <text x="930" y="121">Video generation</text><text x="930" y="153">&amp; world models</text>
+</g>
+<g stroke-width="2" stroke-linecap="round"><path d="M30 186h32" stroke="#d8ff6b"/><path d="M330 186h32" stroke="#8bdcff"/><path d="M630 186h32" stroke="#a6a1ff"/><path d="M930 186h32" stroke="#8bdcff"/></g>
+</svg>

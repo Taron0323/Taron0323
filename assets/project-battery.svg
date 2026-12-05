@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="240" viewBox="0 0 600 240" role="img" aria-labelledby="title desc">
+<title id="title">2026 MCM · Battery Modeling</title>
+<desc id="desc">Electrical · Thermal · Usage models. Open-source project by Taron0323.</desc>
+<defs>
+ <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101725"/><stop offset="1" stop-color="#090d16"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#8bdcff" stop-opacity=".09"/><stop offset="1" stop-color="#8bdcff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x=".5" y=".5" width="599" height="239" rx="20" fill="url(#surface)" stroke="#283143"/>
+<ellipse cx="491" cy="91" rx="150" ry="142" fill="url(#light)"/>
+<path d="M30 30h34" stroke="#8bdcff" stroke-width="3" stroke-linecap="round"/>
+<g fill="#f2f5fb" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif"><text x="30" y="75" font-size="30" font-weight="700" letter-spacing="-.8">2026 MCM</text><text x="30" y="110" font-size="30" font-weight="700" letter-spacing="-.8">Battery Modeling</text></g>
+<g><g fill="none" stroke-linejoin="round">
+<rect x="426" y="35" width="98" height="94" rx="13" fill="#101b24" stroke="#8bdcff" stroke-opacity=".7" stroke-width="1.5"/>
+<path d="M454 34v-7h42v7" stroke="#8bdcff" stroke-opacity=".7" stroke-width="1.5"/>
+<path d="M438 58h74M438 82h74M438 106h74" stroke="#8bdcff" stroke-opacity=".12" stroke-width="15"/>
+<path d="m483 47-22 35h21l-13 32 28-42h-22z" fill="#d8ff6b" stroke="none"/>
+<path d="M402 96c10 0 9-38 19-38M530 110c13 0 13-31 27-31" stroke="#8bdcff" stroke-opacity=".6" stroke-width="1.4" stroke-linecap="round"/>
+<circle cx="401" cy="96" r="3" fill="#8bdcff" stroke="none"/><circle cx="557" cy="79" r="3" fill="#8bdcff" stroke="none"/>
+</g></g>
+<path d="M30 165H570" stroke="#283143"/>
+<text x="30" y="202" fill="#b0bdd0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="17">Electrical · Thermal · Usage models</text>
+<g transform="translate(549 194)" fill="none" stroke="#8bdcff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-8 6 6-8M-5-8H6V3"/></g>
+</svg>
