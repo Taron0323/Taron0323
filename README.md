@@ -30,6 +30,19 @@
 
 Future-action prediction and plan-consistency regularization for lookahead in autoregressive LLM agents.
 
+**[The Latent Clock: Predicting and Repairing Collision Failure in Video Generation](https://arxiv.org/abs/2611.39271)**<br>
+**Taoran Fu**\*, Ziqian Wang\*, Haoyang Wu\*, Huanyao Zhang, Ji Jiang, Jiepeng Zhou, Long Bai, Qinghua Zhao<br>
+**arXiv preprint · 2026 · First author**.<br>
+<sub>\* Equal contribution.</sub>
+
+Analyzing collision failures under temporal compression and reducing them with adaptive frame timing and rebound-speed supervision.
+
+**[CoWeave: Identity-Specific Context Reasoning for Persistent Multi-Camera Tracking](https://arxiv.org/abs/2611.38993)**<br>
+Haoyang Wu, **Taoran Fu**, Shoudong Han, Chaoyue Li, Ziqian Wang, Jiachen Luo, Zhenhao Zhang, Sijia Chen, Heng Li, Hao Geng, Liuzhou Zhang, Zhenyang Xie<br>
+**arXiv preprint · 2026 · Second author**.
+
+Identity-specific context reasoning, shared evidence retrieval, and revisable memory for persistent multi-camera tracking.
+
 **[MUR: Multimodal Unified Refinement for Multimedia Recommendation](https://doi.org/10.1007/978-981-96-6588-4_27)**<br>
 **Taoran Fu**, Jiaxuan Cao, Ziqian Wang, Min Yang<br>
 **ICONIP 2024** · LNCS 15290, pp. 387-401 (2025).
