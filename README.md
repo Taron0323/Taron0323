@@ -39,7 +39,7 @@ Analyzing collision failures under temporal compression and reducing them with a
 
 **[CoWeave: Identity-Specific Context Reasoning for Persistent Multi-Camera Tracking](https://arxiv.org/abs/2611.38993)**<br>
 Haoyang Wu\*, **Taoran Fu**\*, Shoudong Han, Chaoyue Li, Ziqian Wang, Jiachen Luo, Zhenhao Zhang, Sijia Chen, Heng Li, Hao Geng, Liuzhou Zhang, Zhenyang Xie<br>
-**arXiv preprint · 2026 · Co-first author (listed second)**.<br>
+**arXiv preprint · 2026 · Co-first author**.<br>
 <sub>\* Equal contribution.</sub>
 
 Identity-specific context reasoning, shared evidence retrieval, and revisable memory for persistent multi-camera tracking.
