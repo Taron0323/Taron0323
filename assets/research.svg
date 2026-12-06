@@ -1,34 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
 <title id="title">Research directions</title>
 <desc id="desc">Multimodal learning and recommendation; long-horizon LLM agents; multimodal RAG; video generation and world models.</desc>
-<defs><linearGradient id="surface" x2="1" y2="1"><stop stop-color="#101725"/><stop offset="1" stop-color="#090d16"/></linearGradient></defs>
-<rect x=".5" y=".5" width="1199" height="219" rx="20" fill="url(#surface)" stroke="#283143"/>
-<g stroke="#283143"><path d="M300 28v164M600 28v164M900 28v164"/></g>
-<g transform="translate(30 25)" fill="none" stroke="#d8ff6b" stroke-width="1.5">
- <path d="m8 5 20 12v23L8 52-12 40V17z" transform="translate(20 0)" stroke-opacity=".7"/>
- <path d="m28 17 23-12 20 12v23L51 52 28 40" stroke-opacity=".38"/>
- <circle cx="28" cy="28" r="5" fill="#d8ff6b" stroke="none"/>
- <path d="M28 28 8 17m20 11 23-11m-23 11v23" stroke-opacity=".65"/>
+<defs>
+ <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#eef4ff"/></linearGradient>
+ <linearGradient id="peach" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#fff3e9"/></linearGradient>
+ <linearGradient id="purple" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#f5f0fc"/></linearGradient>
+ <linearGradient id="mint" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#eef8f3"/></linearGradient>
+</defs>
+<rect x=".7" y=".7" width="286.6" height="218.6" rx="20" fill="url(#blue)" stroke="#dfe7f4" stroke-width="1.4"/>
+<rect x="304.7" y=".7" width="286.6" height="218.6" rx="20" fill="url(#peach)" stroke="#f0e4da" stroke-width="1.4"/>
+<rect x="608.7" y=".7" width="286.6" height="218.6" rx="20" fill="url(#purple)" stroke="#e8e0f2" stroke-width="1.4"/>
+<rect x="912.7" y=".7" width="286.6" height="218.6" rx="20" fill="url(#mint)" stroke="#dcebe4" stroke-width="1.4"/>
+<g transform="translate(27 27)">
+ <rect x="0" y="6" width="36" height="36" rx="11" fill="#e1eafa" transform="rotate(-9 18 24)"/>
+ <rect x="26" y="0" width="36" height="36" rx="11" fill="#c4d6f4" fill-opacity=".75" transform="rotate(9 44 18)"/>
+ <circle cx="31" cy="24" r="7" fill="#ffffff"/>
+ <circle cx="31" cy="24" r="3" fill="#4f75d9"/>
 </g>
-<g transform="translate(330 25)" fill="none" stroke="#8bdcff" stroke-width="1.5" stroke-linecap="round">
- <path d="M0 37c16 0 13-29 29-29s13 29 29 29 14-29 30-29" stroke-opacity=".55"/>
- <circle cx="1" cy="37" r="4" fill="#8bdcff" stroke="none"/><circle cx="29" cy="8" r="4" fill="#8bdcff" stroke="none"/>
- <circle cx="58" cy="37" r="4" fill="#8bdcff" stroke="none"/><path d="m81 3 8 5-8 5"/>
+<g transform="translate(332 27)" fill="none" stroke-linecap="round">
+ <path d="M3 37c16 0 13-28 29-28s14 28 30 28 13-28 29-28" stroke="#deb49b" stroke-width="2"/>
+ <circle cx="3" cy="37" r="5" fill="#efc9af" stroke="#ffffff" stroke-width="2"/>
+ <circle cx="32" cy="9" r="5" fill="#d98358" stroke="#ffffff" stroke-width="2"/>
+ <circle cx="62" cy="37" r="5" fill="#efc9af" stroke="#ffffff" stroke-width="2"/>
+ <path d="m84 4 8 5-8 5" stroke="#d98358" stroke-width="2"/>
 </g>
-<g transform="translate(630 25)" fill="none" stroke="#a6a1ff" stroke-width="1.5" stroke-linejoin="round">
- <path d="M0 5h31v40H0zM12 13h12M7 20h17M7 27h14" stroke-opacity=".55"/>
- <path d="M53 5h31v40H53zM60 13h17M60 20h17M60 27h14" stroke-opacity=".55"/>
- <path d="M31 25h22m-6-5 6 5-6 5" stroke="#d8ff6b"/>
+<g transform="translate(636 27)">
+ <rect x="0" y="6" width="31" height="38" rx="7" fill="#f4effb" stroke="#cbbde4"/>
+ <rect x="52" y="0" width="31" height="38" rx="7" fill="#ffffff" stroke="#cbbde4"/>
+ <path d="M8 16h15M8 23h12M60 10h15M60 17h12" fill="none" stroke="#b19cd4" stroke-width="2" stroke-linecap="round"/>
+ <path d="M31 24h20m-6-5 6 5-6 5" fill="none" stroke="#8a75c6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<g transform="translate(930 25)" fill="none" stroke="#8bdcff" stroke-width="1.5" stroke-linejoin="round">
- <path d="m0 19 30-16 30 16-30 17zM0 19v25l30 16 30-16V19M30 36v24" stroke-opacity=".55"/>
- <path d="m36 12 26-8 24 17-26 8z" stroke="#d8ff6b" stroke-opacity=".65"/>
+<g transform="translate(940 27)">
+ <path d="m3 17 27-14 27 14-27 15z" fill="#d4ebe2" stroke="#8ebdad" stroke-linejoin="round"/>
+ <path d="M3 17v26l27 14V32z" fill="#edf7f2" stroke="#8ebdad" stroke-linejoin="round"/>
+ <path d="m30 32 27-15v26L30 57z" fill="#b9dacb" fill-opacity=".8" stroke="#8ebdad" stroke-linejoin="round"/>
+ <path d="m39 9 27-5 22 17-27 5z" fill="#fff3e5" fill-opacity=".9" stroke="#dbb997" stroke-linejoin="round"/>
 </g>
-<g fill="#f2f5fb" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="23" font-weight="650" letter-spacing="-.4">
- <text x="30" y="121">Multimodal learning</text><text x="30" y="153">&amp; recommendation</text>
- <text x="330" y="121">Long-horizon</text><text x="330" y="153">LLM agents</text>
- <text x="630" y="121">Multimodal RAG</text>
- <text x="930" y="121">Video generation</text><text x="930" y="153">&amp; world models</text>
+<g fill="#20314f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="650" letter-spacing="-.4">
+ <text x="27" y="127">Multimodal learning</text><text x="27" y="160">&amp; recommendation</text>
+ <text x="331" y="127">Long-horizon</text><text x="331" y="160">LLM agents</text>
+ <text x="635" y="127">Multimodal RAG</text>
+ <text x="939" y="127">Video generation</text><text x="939" y="160">&amp; world models</text>
 </g>
-<g stroke-width="2" stroke-linecap="round"><path d="M30 186h32" stroke="#d8ff6b"/><path d="M330 186h32" stroke="#8bdcff"/><path d="M630 186h32" stroke="#a6a1ff"/><path d="M930 186h32" stroke="#8bdcff"/></g>
+<g fill="#4f75d9"><circle cx="30" cy="189" r="3"/></g>
+<circle cx="334" cy="189" r="3" fill="#d98358"/><circle cx="638" cy="189" r="3" fill="#8a75c6"/><circle cx="942" cy="189" r="3" fill="#41988d"/>
 </svg>

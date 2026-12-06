@@ -1,19 +1,18 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Taron0323/Taron0323/main/assets/header.svg?v=3" alt="Taoran Fu / Taron — Multimodal intelligence. Agents that plan. Models that see. Worlds that move." width="100%" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Taron0323/Taron0323/main/assets/header-mobile.svg?v=4" />
+    <img src="https://raw.githubusercontent.com/Taron0323/Taron0323/main/assets/header.svg?v=4" alt="Taoran Fu / Taron — Multimodal intelligence. Agents that plan. Models that see. Worlds that move." width="100%" />
+  </picture>
 </p>
 
 <p align="center">
-  <a href="mailto:futaoran2003@gmail.com">Email</a>
-  &nbsp;·&nbsp;
   <a href="#news">News</a>
-  &nbsp;·&nbsp;
+  &nbsp; · &nbsp;
   <a href="#publications">Publications</a>
-  &nbsp;·&nbsp;
-  <a href="#research-interests">Research interests</a>
-  &nbsp;·&nbsp;
-  <a href="#selected-projects">Selected projects</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Taron0323?tab=repositories">All repositories</a>
+  &nbsp; · &nbsp;
+  <a href="#research-interests">Research</a>
+  &nbsp; · &nbsp;
+  <a href="#selected-projects">Projects</a>
 </p>
 
 <p align="center">
@@ -107,7 +106,10 @@ Multimodal recommendation with contrastive learning, modality denoising, and dua
 
 ## Research interests
 
-<img src="assets/research.svg" alt="Four connected research directions: multimodal learning and recommendation, long-horizon LLM agents, multimodal RAG, and video generation and world models." width="100%" />
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/research-mobile.svg" />
+  <img src="assets/research.svg" alt="Four connected research directions: multimodal learning and recommendation, long-horizon LLM agents, multimodal RAG, and video generation and world models." width="100%" />
+</picture>
 
 - **Multimodal recommendation:** contrastive learning, graph representation learning, feature denoising, and multimodal fusion.
 - **LLM agents and planning:** long-horizon decision-making, future-action prediction, and plan consistency.
@@ -118,36 +120,41 @@ Multimodal recommendation with contrastive learning, modality denoising, and dua
 
 🛠️ I also build **open-source skills and workflows for mathematical modeling**, with tools for model design, validation, and research writing.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Taron0323/Huawei-Cup-Mathematical-Modeling-Skill"><img src="assets/project-huawei.svg" alt="Huawei Cup Modeling Skill" width="100%" /></a>
-      <h3><a href="https://github.com/Taron0323/Huawei-Cup-Mathematical-Modeling-Skill">Huawei Cup Modeling Skill</a></h3>
-      <p>A Codex skill for mathematical modeling, validation, paper revision, and Huawei Cup presentation preparation.</p>
-      <p><sub>CODEX SKILL · MATHEMATICAL MODELING</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Taron0323/mathmodel-astra"><img src="assets/project-astra.svg" alt="mathmodel-astra" width="100%" /></a>
-      <h3><a href="https://github.com/Taron0323/mathmodel-astra">mathmodel-astra</a></h3>
-      <p>A Codex skill connecting problem formulation, models, solvers, validation, figures, and research writing.</p>
-      <p><sub>RESEARCH WORKFLOWS · PYTHON</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Taron0323/CUMCM-2026-SKILL-Auto-Mathematical-Modeling-Workflow"><img src="assets/project-cumcm.svg" alt="CUMCM Modeling Workflow" width="100%" /></a>
-      <h3><a href="https://github.com/Taron0323/CUMCM-2026-SKILL-Auto-Mathematical-Modeling-Workflow">CUMCM Modeling Workflow</a></h3>
-      <p>A lightweight, model-agnostic skill for mathematical modeling, from reading the problem to checking results.</p>
-      <p><sub>AGENT SKILLS · CUMCM</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Taron0323/2026MCM-A"><img src="assets/project-battery.svg" alt="2026 MCM · Battery Modeling" width="100%" /></a>
-      <h3><a href="https://github.com/Taron0323/2026MCM-A">2026 MCM · Battery Modeling</a></h3>
-      <p>A smartphone battery modeling project combining electrical, thermal, and usage models to predict time to empty.</p>
-      <p><sub>BATTERY MODELS · PYTHON</sub></p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/Taron0323/Huawei-Cup-Mathematical-Modeling-Skill"><img src="assets/project-huawei.svg" alt="Huawei Cup Modeling Skill" width="600" /></a>
+</p>
+
+<p align="center">
+  A Codex skill for mathematical modeling, validation, paper revision, and Huawei Cup presentation preparation.<br>
+  <sub>CODEX SKILL · MATHEMATICAL MODELING</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Taron0323/mathmodel-astra"><img src="assets/project-astra.svg" alt="mathmodel-astra" width="600" /></a>
+</p>
+
+<p align="center">
+  A Codex skill connecting problem formulation, models, solvers, validation, figures, and research writing.<br>
+  <sub>RESEARCH WORKFLOWS · PYTHON</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Taron0323/CUMCM-2026-SKILL-Auto-Mathematical-Modeling-Workflow"><img src="assets/project-cumcm.svg" alt="CUMCM Modeling Workflow" width="600" /></a>
+</p>
+
+<p align="center">
+  A lightweight, model-agnostic skill for mathematical modeling, from reading the problem to checking results.<br>
+  <sub>AGENT SKILLS · CUMCM</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Taron0323/2026MCM-A"><img src="assets/project-battery.svg" alt="2026 MCM · Battery Modeling" width="600" /></a>
+</p>
+
+<p align="center">
+  A smartphone battery modeling project combining electrical, thermal, and usage models to predict time to empty.<br>
+  <sub>BATTERY MODELS · PYTHON</sub>
+</p>
 
 <p align="center">
   <b>Research &amp; open source.</b><br>
