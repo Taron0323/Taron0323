@@ -13,13 +13,15 @@ I work on multimodal learning and reasoning, long-horizon LLM agents, multimodal
 
 ## News
 
+**2026.12.8** — **[ForeAct](https://arxiv.org/abs/2612.12987)**, accepted to **AAAI 2027**, is now available on arXiv. [PDF](https://arxiv.org/pdf/2612.12987)
+
 **2026.12.1** — 🎉 **ForeAct** has been accepted to **AAAI 2027** · **First author**.
 
 ## Publications
 
-**ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching**<br>
-**Taoran Fu**<br>
-**AAAI 2027** · Accepted · **First author** · CCF A · CORE A\*
+**[ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching](https://arxiv.org/abs/2612.12987)**<br>
+**Taoran Fu**, Ziqian Wang, Shugong Xu<br>
+**AAAI 2027** · Accepted · **First author** · CCF A · CORE A\* · [arXiv](https://arxiv.org/abs/2612.12987) · [PDF](https://arxiv.org/pdf/2612.12987)
 
 Future-action prediction and plan-consistency regularization for lookahead in autoregressive LLM agents.
 
