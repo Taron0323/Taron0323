@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<p><a href="#news">News</a> · <a href="#publications">Publications</a> · <a href="#research-interests">Research</a> · <a href="#selected-projects">Projects</a></p>
+<p><a href="#news">News</a> · <a href="#publications">Publications</a> · <a href="#research-interests">Research</a> · <a href="#selected-projects">Projects</a> · <a href="https://github.com/Taron0323?tab=achievements">Achievements</a></p>
 
 I work on multimodal learning and reasoning, long-horizon LLM agents, multimodal RAG, and physically consistent video generation.
 
